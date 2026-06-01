@@ -1,3 +1,4 @@
+
 # Team Task Tracker API
 
 A production-ready REST API for team-based task management with authentication, role-based access control (RBAC), Redis caching, and containerized deployment.
@@ -393,3 +394,6 @@ MIT
 ## Contributors
 
 Built as a take-home assignment for SDE II role.
+=======
+# team-track-task
+User Registration &amp; Login Role-Based Access Control (Admin, Manager, Member) Create, Update, Delete Tasks Assign Tasks to Team Members Task Status Tracking (Pending, In Progress, Completed) Dashboard with Task Statistics API Documentation using Swagger Redis Caching for Better Performance
